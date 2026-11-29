@@ -101,6 +101,8 @@ python crawl_apify.py https://docs.python.org/3/tutorial/ --max-pages 200 --site
 
 It costs $1 per 1,000 pages returned. Failed pages, robots.txt skips and duplicates are free, and `--max-charge-usd` stops the run at a spending limit. Apify's free plan includes $5 a month to spend in Apify Store, enough for about 5,000 pages.
 
+The same crawler is also available as a plain HTTP API on RapidAPI, up to 20 pages per call with a free tier: [Website Crawler to Markdown](https://rapidapi.com/librevlad/api/website-crawler-to-markdown). I am the author of that API too.
+
 ## Be a good citizen
 
 Crawl only sites whose content you have the right to use, respect robots.txt and keep the delay. The site's terms still apply to the text you store.
